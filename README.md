@@ -28,3 +28,7 @@ Start the container and open [http://localhost:8080](http://localhost:8080):
 ```sh
 docker run --rm -p 8080:80 bhhb
 ```
+
+The container logs the access URL on startup. If you publish a different host
+port, set `APP_URL` to match it (for example, `-p 9000:80 -e
+APP_URL=http://localhost:9000`).
