@@ -14,3 +14,17 @@ View HTTP history exported from Burp Suite Community Edition(CE).
 - Linked Forum thread - [How do I view items export from Burp's proxy's history?](https://forum.portswigger.net/thread/how-do-i-view-items-export-from-burp-s-proxy-s-history-0ae0f99e)
 
 <kbd>[![](src/assets/bhhb.png)](https://raw.githubusercontent.com/adityatelange/bhhb/main/src/assets/bhhb.png)</kbd>
+
+## Run with Docker
+
+Build the Docker image from the repository root:
+
+```sh
+docker build -t bhhb .
+```
+
+Start the container and open [http://localhost:8080](http://localhost:8080):
+
+```sh
+docker run --rm -p 8080:80 bhhb
+```
